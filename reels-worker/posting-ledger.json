@@ -314,5 +314,11 @@
     "time": "18:15",
     "state": "reserved-before-publication",
     "run_id": "46195055539"
+  },
+  "2026-11-28/reel": {
+    "kind": "reel",
+    "time": "19:15",
+    "state": "reserved-before-publication",
+    "run_id": "46213498016"
   }
 }
