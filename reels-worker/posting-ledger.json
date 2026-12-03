@@ -356,5 +356,11 @@
     "time": "12:15",
     "state": "reserved-before-publication",
     "run_id": "47160281459"
+  },
+  "2026-12-03/photo-evening": {
+    "kind": "photo",
+    "time": "18:15",
+    "state": "reserved-before-publication",
+    "run_id": "47215935590"
   }
 }
