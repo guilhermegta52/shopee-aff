@@ -389,7 +389,13 @@
   "2026-12-04/reel": {
     "kind": "reel",
     "time": "19:15",
-    "state": "reserved-before-publication",
-    "run_id": "47446959174"
+    "state": "published",
+    "run_id": "47446959174",
+    "publication": {
+      "publishedId": "17881884528566653",
+      "itemId": "58269086536",
+      "videoUrl": "https://j5rfrcfszx44xvyu.public.blob.vercel-storage.com/promo-radar/reels/2026-12-04-58269086536.mp4",
+      "at": "2026-12-04T23:29:43.081Z"
+    }
   }
 }
