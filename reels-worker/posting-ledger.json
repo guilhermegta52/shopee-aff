@@ -397,5 +397,11 @@
       "videoUrl": "https://j5rfrcfszx44xvyu.public.blob.vercel-storage.com/promo-radar/reels/2026-12-04-58269086536.mp4",
       "at": "2026-12-04T23:29:43.081Z"
     }
+  },
+  "2026-12-05/photo-evening": {
+    "kind": "photo",
+    "time": "18:15",
+    "state": "reserved-before-publication",
+    "run_id": "47572069104"
   }
 }
