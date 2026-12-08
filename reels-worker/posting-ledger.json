@@ -467,5 +467,11 @@
     "time": "18:15",
     "state": "reserved-before-publication",
     "run_id": "47947234974"
+  },
+  "2026-12-08/photo-lunch": {
+    "kind": "photo",
+    "time": "12:15",
+    "state": "reserved-before-publication",
+    "run_id": "48159311256"
   }
 }
