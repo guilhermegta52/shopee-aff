@@ -489,7 +489,18 @@
   "2026-12-10/photo-evening": {
     "kind": "photo",
     "time": "18:15",
-    "state": "reserved-before-publication",
-    "run_id": "48692226953"
+    "state": "published",
+    "run_id": "48692226953",
+    "publication": {
+      "publishedId": "18086889209723250",
+      "itemId": "22197914152",
+      "kind": "photo",
+      "photos": 1,
+      "at": "2026-12-11T01:43:38.249Z",
+      "tiktok": {
+        "status": "not_configured",
+        "error": "CRON_SECRET ausente no GitHub Actions"
+      }
+    }
   }
 }
