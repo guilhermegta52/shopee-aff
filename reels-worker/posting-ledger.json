@@ -514,5 +514,11 @@
     "time": "18:15",
     "state": "reserved-before-publication",
     "run_id": "49046739828"
+  },
+  "2026-12-14/photo-evening": {
+    "kind": "photo",
+    "time": "18:15",
+    "state": "reserved-before-publication",
+    "run_id": "49406694912"
   }
 }
