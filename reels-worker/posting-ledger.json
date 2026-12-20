@@ -638,5 +638,11 @@
     "time": "19:15",
     "state": "reserved-before-publication",
     "run_id": "50555952793"
+  },
+  "2026-12-19/photo-night": {
+    "kind": "photo",
+    "time": "20:45",
+    "state": "reserved-before-publication",
+    "run_id": "50569362978"
   }
 }
