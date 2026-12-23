@@ -8,7 +8,8 @@ export async function resolveAccount(env=process.env,fetcher=fetch){
   const version=env.IG_GRAPH_VERSION||'v24.0';
   const base=host+'/'+version;
   async function get(path,fields){
-    const q=new URLSearchParams({access_token:token,...(fields?{fields}:{})});
+    const q=new URLSearchParams({access_token:token});
+    if(fields)q.set('fields',fields);
     const response=await fetcher(base+'/'+path+'?'+q,{signal:AbortSignal.timeout(30000)});
     const data=await response.json();
     if(!response.ok||data.error)throw Error('Instagram: '+(data.error?.message||response.status));
@@ -17,10 +18,17 @@ export async function resolveAccount(env=process.env,fetcher=fetch){
   let account;
   if(facebook){
     // Facebook Login uses the Instagram business account, not a Page or App ID.
-    const pages=await get('me/accounts','instagram_business_account{id,username}');
-    const accounts=(pages.data||[]).map(p=>p.instagram_business_account).filter(Boolean);
-    account=accounts.find(a=>String(a.id)===String(env.INSTAGRAM_ACCOUNT_ID));
-    if(!account&&accounts.length===1)account=accounts[0];
+    try{
+      const pages=await get('me/accounts','instagram_business_account{id,username}');
+      const accounts=(pages.data||[]).map(p=>p.instagram_business_account).filter(Boolean);
+      account=accounts.find(a=>String(a.id)===String(env.INSTAGRAM_ACCOUNT_ID));
+      if(!account&&accounts.length===1)account=accounts[0];
+    }catch(e){/* system-user tokens may not list Pages; fall through to direct lookup */}
+    if(!account&&env.INSTAGRAM_ACCOUNT_ID){
+      // Unified/system-user token: query the configured IG account directly.
+      const direct=await get(encodeURIComponent(env.INSTAGRAM_ACCOUNT_ID),'username');
+      if(direct&&direct.id)account={id:String(direct.id),username:direct.username||''};
+    }
     if(!account)throw Error('Nenhuma conta profissional única acessível pelo Facebook Login; reconecte a conta correta');
   }else{
     const me=await get('me','id,user_id,username');
