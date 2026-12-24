@@ -737,5 +737,11 @@
         "error": "CRON_SECRET ausente no GitHub Actions"
       }
     }
+  },
+  "2026-12-24/photo-evening": {
+    "kind": "photo",
+    "time": "18:15",
+    "state": "reserved-before-publication",
+    "run_id": "51671484088"
   }
 }
