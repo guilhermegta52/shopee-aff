@@ -720,5 +720,11 @@
         "error": "CRON_SECRET ausente no GitHub Actions"
       }
     }
+  },
+  "2026-12-24/photo-lunch": {
+    "kind": "photo",
+    "time": "12:15",
+    "state": "reserved-before-publication",
+    "run_id": "51627938003"
   }
 }
