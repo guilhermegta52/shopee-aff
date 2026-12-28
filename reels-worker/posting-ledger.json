@@ -955,5 +955,11 @@
       "videoUrl": "https://j5rfrcfszx44xvyu.public.blob.vercel-storage.com/promo-radar/reels/2026-12-28-58202483331.mp4",
       "at": "2026-12-28T01:01:28.350Z"
     }
+  },
+  "2026-12-28/photo-lunch": {
+    "kind": "photo",
+    "time": "12:15",
+    "state": "reserved-before-publication",
+    "run_id": "52334684087"
   }
 }
