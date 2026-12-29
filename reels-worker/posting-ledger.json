@@ -1005,7 +1005,18 @@
   "2026-12-29/photo-lunch": {
     "kind": "photo",
     "time": "12:15",
-    "state": "reserved-before-publication",
-    "run_id": "52558249324"
+    "state": "published",
+    "run_id": "52558249324",
+    "publication": {
+      "publishedId": "18665341924056533",
+      "itemId": "45963749827",
+      "kind": "photo",
+      "photos": 1,
+      "at": "2026-12-29T16:00:18.461Z",
+      "tiktok": {
+        "status": "not_configured",
+        "error": "CRON_SECRET ausente no GitHub Actions"
+      }
+    }
   }
 }
