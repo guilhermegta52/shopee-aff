@@ -1173,5 +1173,11 @@
       "videoUrl": "https://j5rfrcfszx44xvyu.public.blob.vercel-storage.com/promo-radar/reels/2027-01-01-18931705150.mp4",
       "at": "2027-01-01T00:16:53.463Z"
     }
+  },
+  "2026-12-31/photo-night": {
+    "kind": "photo",
+    "time": "20:45",
+    "state": "reserved-before-publication",
+    "run_id": "53077456791"
   }
 }
